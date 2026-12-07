@@ -23,7 +23,7 @@
 **Freshness Clock AI** is a full-stack **3-Model Hybrid AI System** that inspects single or multi-fruit photos (**Apple, Banana, and Orange**) to determine visual freshness, remaining edible shelf-life, food-safety risks, and ripeness-adjusted nutritional value.
 
 - **Live Web Application (Mobile & Desktop):** https://freshness-clock-ai.vercel.app
-- **24/7 Cloud Inference API (Hugging Face Spaces):** https://assaduzzaman2005-freshness-clock-api.hf.space
+<!-- /** - **24/7 Cloud Inference API (Hugging Face Spaces):** https://assaduzzaman2005-freshness-clock-api.hf.space **/ -->
 - **Complete 23-Step Training & Analytics Notebook:** [Freshness_Clock_AI_Training.ipynb](Freshness_Clock_AI_Training.ipynb)
 
 ### Core Capabilities
